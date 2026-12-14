@@ -104,9 +104,11 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
           {/* At a glance */}
           <aside className="lg:sticky lg:top-24 lg:self-start" aria-label="Project details">
             <dl className="divide-y divide-line rounded-[20px] border border-line bg-surface text-sm">
-              <Fact label="Status">
-                <StatusBadge status={project.status} />
-              </Fact>
+              {project.status && (
+                <Fact label="Status">
+                  <StatusBadge status={project.status} />
+                </Fact>
+              )}
               <Fact label="Category">{project.categoryLabel}</Fact>
               <Fact label="Built with">
                 {project.stack.length > 0 ? (

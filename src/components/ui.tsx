@@ -114,7 +114,8 @@ const statusColour: Record<ProjectStatus, string> = {
   Archived: "text-archived",
 };
 
-export function StatusBadge({ status, className }: { status: ProjectStatus; className?: string }) {
+export function StatusBadge({ status, className }: { status?: ProjectStatus; className?: string }) {
+  if (!status) return null;
   return (
     <span
       className={cn(

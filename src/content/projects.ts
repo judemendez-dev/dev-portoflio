@@ -52,7 +52,8 @@ export type Project = {
   categoryLabel: string;
   /** Which filters this project appears under. */
   categories: CategoryId[];
-  status: ProjectStatus;
+  /** Leave out to show no status badge. */
+  status?: ProjectStatus;
   stack: string[];
   /** Shown in the "Selected projects" section on the homepage. */
   featured?: boolean;
@@ -156,6 +157,54 @@ const allProjects: Project[] = [
     ],
     features: ["Identifying repeated behaviours", "Spotting the triggers behind them", "Progress tracking and accountability"],
     // TODO (your input): why you built it, challenges and lessons learned.
+  },
+  {
+    slug: "daily-ereader-newspaper",
+    name: "Daily eReader Newspaper",
+    description:
+      "A Python automation that lays out the morning's news as a two-column newspaper PDF and delivers it to my Kindle.",
+    categoryLabel: "Automation / Python",
+    categories: ["automation"],
+    status: "Live",
+    stack: ["Python", "ReportLab", "Pillow", "cron"],
+    hue: 210,
+    cover: { src: "/projects/daily-ereader-newspaper/cover.webp", alt: "Daily eReader Newspaper preview: an app window showing the front page of The Jude Times with a checklist for collecting, laying out and sending it", width: 1600, height: 1000 },
+    overview: [
+      "Each morning a script on my Mac mini collects stories from ABC News, The Guardian and The Conversation, lays them out as a newspaper sized for a Kindle screen, and emails the edition to the device. It is built for personal reading.",
+    ],
+    features: [
+      "Front page with a lead story, photo and teasers",
+      "Linked contents page and PDF bookmarks for each section",
+      "Scheduled for Sydney time, including daylight saving",
+      "Retries a failed send until 10am",
+      "Removes editions older than two weeks",
+    ],
+    why: ["I wanted the morning's news in one finished edition that I could read on my Kindle."],
+    challenges: [
+      "Fitting a two-column layout with photos onto a small e-reader screen",
+      "Keeping delivery on Sydney time through daylight saving",
+      "Carrying on when one news source fails",
+    ],
+  },
+  {
+    slug: "jamestown-police-mdt",
+    name: "Jamestown Police MDT",
+    description: "A police MDT (mobile data terminal) built for a popular online roleplay community.",
+    categoryLabel: "Community Tool / Desktop App",
+    categories: ["automation"],
+    stack: ["Python", "Local AI"],
+    hue: 218,
+    cover: { src: "/projects/jamestown-police-mdt/cover.webp", alt: "Jamestown Police MDT preview: an app window showing charge analysis, jail time and incident narrative cards with sample data", width: 1600, height: 1000 },
+    overview: [
+      "A desktop app for Jamestown Police Department roleplay in Roblox. It brings statute lookup, charge recommendations, narrative writing and arrest and citation records into one place, and runs entirely offline on the officer's own PC.",
+    ],
+    features: [
+      "Suggests applicable charges from a plain-English description of an incident",
+      "Jail time and fine calculator",
+      "Drafts incident narratives for the officer to review and approve",
+      "Imports statutes from PDF, DOCX, TXT or CSV",
+      "Arrest and citation registers with search and CSV export",
+    ],
   },
 ];
 
