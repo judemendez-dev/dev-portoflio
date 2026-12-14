@@ -81,34 +81,6 @@ export type Project = {
 
 const allProjects: Project[] = [
   {
-    slug: "routely",
-    name: "Routely",
-    description:
-      "A navigation app concept built around the needs of heavy vehicle drivers, with route planning, navigation and vehicle-aware travel considerations.",
-    categoryLabel: "Navigation / Web Application",
-    categories: ["web-apps"],
-    // TODO (your input): confirm the status. "Live", "In Development" or "Archived".
-    status: "Live",
-    // TODO (your input): add the technologies Routely is built with.
-    stack: [],
-    featured: true,
-    hue: 152,
-    cover: { src: "/projects/routely/cover.webp", alt: "Routely preview: a route plotted on a dark map with heavy vehicle compliance, bridge and weight, and route restriction checks marked as passed", width: 1600, height: 1000 },
-    url: "https://routely.com.au",
-    // github: "TODO (your input): add if the repo is public",
-    overview: [
-      "Routely is a navigation application concept designed around the needs of heavy vehicle drivers. It brings route planning and navigation together with vehicle-aware travel considerations, so the route makes sense for the vehicle actually being driven.",
-    ],
-    problem: [
-      "Most navigation apps are built for cars. Heavy vehicle drivers have a different set of considerations when planning a trip, and Routely is an exploration of what navigation looks like when it starts from those needs instead.",
-    ],
-    features: ["Route planning", "Turn-by-turn navigation", "Vehicle-aware travel considerations"],
-    // TODO (your input): why you built it, challenges and lessons learned.
-    // why: ["..."],
-    // challenges: ["..."],
-    // lessons: ["..."],
-  },
-  {
     slug: "optitune",
     name: "Optitune",
     description:
@@ -139,26 +111,6 @@ const allProjects: Project[] = [
     // TODO (your input): challenges and lessons learned.
   },
   {
-    slug: "steady-tracker",
-    name: "Steady Tracker",
-    description:
-      "A personal habit tracker that focuses on identifying repeated behaviours and triggers, and helps set you up for success.",
-    categoryLabel: "Productivity / Web Application",
-    categories: ["web-apps"],
-    // TODO (your input): confirm the status.
-    status: "Live",
-    stack: ["Next.js", "Supabase", "Tailwind CSS"],
-    featured: true,
-    hue: 32,
-    cover: { src: "/projects/steady-tracker/cover.webp", alt: "Steady Tracker preview: a 14-day streak, a progress chart and a weekly grid of habits", width: 1600, height: 1000 },
-    // url: "TODO (your input): add if it's deployed",
-    overview: [
-      "Steady Tracker is a personal habit tracker built with Next.js, Supabase and Tailwind CSS. Rather than just ticking off days, it focuses on identifying repeated behaviours and the triggers behind them, so you can set yourself up for success.",
-    ],
-    features: ["Identifying repeated behaviours", "Spotting the triggers behind them", "Progress tracking and accountability"],
-    // TODO (your input): why you built it, challenges and lessons learned.
-  },
-  {
     slug: "daily-ereader-newspaper",
     name: "Daily eReader Newspaper",
     description:
@@ -167,6 +119,7 @@ const allProjects: Project[] = [
     categories: ["automation"],
     status: "Live",
     stack: ["Python", "ReportLab", "Pillow", "cron"],
+    featured: true,
     hue: 210,
     cover: { src: "/projects/daily-ereader-newspaper/cover.webp", alt: "Daily eReader Newspaper preview: an app window showing the front page of The Jude Times with a checklist for collecting, laying out and sending it", width: 1600, height: 1000 },
     overview: [
@@ -185,6 +138,53 @@ const allProjects: Project[] = [
       "Keeping delivery on Sydney time through daylight saving",
       "Carrying on when one news source fails",
     ],
+  },
+  {
+    slug: "routely",
+    name: "Routely",
+    description:
+      "A navigation app concept built around the needs of heavy vehicle drivers, with route planning, navigation and vehicle-aware travel considerations.",
+    categoryLabel: "Navigation / Web Application",
+    categories: ["web-apps"],
+    // TODO (your input): confirm the status. "Live", "In Development" or "Archived".
+    status: "Live",
+    // TODO (your input): add the technologies Routely is built with.
+    stack: [],
+    featured: true,
+    hue: 152,
+    cover: { src: "/projects/routely/cover.webp", alt: "Routely preview: a route plotted on a dark map with heavy vehicle compliance, bridge and weight, and route restriction checks marked as passed", width: 1600, height: 1000 },
+    url: "https://routely.com.au",
+    // github: "TODO (your input): add if the repo is public",
+    overview: [
+      "Routely is a navigation application concept designed around the needs of heavy vehicle drivers. It brings route planning and navigation together with vehicle-aware travel considerations, so the route makes sense for the vehicle actually being driven.",
+    ],
+    problem: [
+      "Most navigation apps are built for cars. Heavy vehicle drivers have a different set of considerations when planning a trip, and Routely is an exploration of what navigation looks like when it starts from those needs instead.",
+    ],
+    features: ["Route planning", "Turn-by-turn navigation", "Vehicle-aware travel considerations"],
+    // TODO (your input): why you built it, challenges and lessons learned.
+    // why: ["..."],
+    // challenges: ["..."],
+    // lessons: ["..."],
+  },
+  {
+    slug: "steady-tracker",
+    name: "Steady Tracker",
+    description:
+      "A personal habit tracker that focuses on identifying repeated behaviours and triggers, and helps set you up for success.",
+    categoryLabel: "Productivity / Web Application",
+    categories: ["web-apps"],
+    // TODO (your input): confirm the status.
+    status: "Live",
+    stack: ["Next.js", "Supabase", "Tailwind CSS"],
+    hue: 32,
+    cover: { src: "/projects/steady-tracker/cover.webp", alt: "Steady Tracker preview: a 14-day streak, a progress chart and a weekly grid of habits", width: 1600, height: 1000 },
+    // url: "TODO (your input): add if it's deployed",
+    overview: [
+      "Steady Tracker is a personal habit tracker built with Next.js, Supabase and Tailwind CSS. Rather than just ticking off days, it focuses on identifying repeated behaviours and the triggers behind them, so you can set yourself up for success.",
+    ],
+    features: ["Identifying repeated behaviours", "Spotting the triggers behind them", "Progress tracking and accountability"],
+    // TODO (your input): why you built it, challenges and lessons learned.
   },
   {
     slug: "jamestown-police-mdt",
